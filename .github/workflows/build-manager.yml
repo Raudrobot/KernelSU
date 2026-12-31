@@ -18,8 +18,6 @@ on:
       - 'userspace/**'
       - 'Cargo.lock'
       - 'Cargo.toml'
-      - '.github/workflows/ci.yml'
-      
   workflow_call:
 
 jobs:
